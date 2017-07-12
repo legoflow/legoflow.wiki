@@ -37,3 +37,5 @@
 [9.1. 如何自定义脚手架](https://github.com/legoflow/legoflow/wiki/9.1.-如何自定义脚手架)
 
 [9.2. 如何自定义 shell](https://github.com/legoflow/legoflow/wiki/9.2.-如何自定义-shell)
+
+[9.3. Vue.js 开发](https://github.com/legoflow/legoflow/wiki/9.3.-Vue.js-开发)
