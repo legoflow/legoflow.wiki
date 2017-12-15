@@ -39,3 +39,6 @@
 [9.2. 如何自定义 shell](https://github.com/legoflow/legoflow/wiki/9.2.-如何自定义-shell)
 
 [9.3. Vue.js 开发](https://github.com/legoflow/legoflow/wiki/9.3.-Vue.js-开发)
+
+[9.4. 如何理解 user node_modules 沙箱](https://github.com/legoflow/legoflow/wiki/9.4.-%E5%A6%82%E4%BD%95%E7%90%86%E8%A7%A3-user-node_modules-%E6%B2%99%E7%AE%B1)
+
