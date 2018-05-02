@@ -1,4 +1,8 @@
-目录
+**v2.0** Wiki 请移步 [这里](https://legoflow.com/wiki)
+
+---
+
+**v1.0** 目录
 
 [1. 简介](https://github.com/legoflow/legoflow/wiki/1.-简介)
 
